@@ -9,3 +9,5 @@ Este repositorio tiene como objetivo recopilar las prácticas, ejercicios y cono
 * **Autora:** Celia Ximena Aguilera Muñoz
 * **Correo electrónico:** [ximena.aguileramunoz@alum.uca.es](mailto:ximena.aguileramunoz@alum.uca.es)
 * **Fecha:** 9 de diciembre de 2026
+* Institucion: Universidad de Cadiz
+* Campus: Jerez de la frontera
